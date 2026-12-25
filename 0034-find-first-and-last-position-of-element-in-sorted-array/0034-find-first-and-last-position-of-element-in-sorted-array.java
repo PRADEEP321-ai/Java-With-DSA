@@ -46,11 +46,7 @@ class Solution {
         int firstIdx = firstOccurance(nums, target);
         int sencondIdx = secondOccurance(nums, target);
 
-        int[] arr = new int[2];
-        arr[0] = firstIdx;
-        arr[1] = sencondIdx;
-
-        return arr;
+        return new int[]{firstIdx, sencondIdx};
         
     }
 }
