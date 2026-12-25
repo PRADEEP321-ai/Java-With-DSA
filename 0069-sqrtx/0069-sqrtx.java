@@ -4,16 +4,21 @@ class Solution {
         if(x == 0 || x == 1) return x;
 
         int l = 1;
-        int h = x / 2;
+        int r = x / 2;
+
         int ans = 0;
 
-        while(l <= h){
-            int mid = l + (h - l) / 2;
-            if((long) mid * mid <= x){
+        while(l <= r){
+            int mid = l + (r - l) / 2;
+            long square = (long) mid * mid;
+            
+            if(square == x){
+                return mid;
+            } else if(square < x){
                 ans = mid;
                 l = mid + 1;
             } else {
-                h = mid - 1;
+                r = mid - 1;
             }
         }
 
