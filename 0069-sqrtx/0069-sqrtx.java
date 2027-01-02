@@ -7,7 +7,6 @@ class Solution {
 
         int left = 1;
         int right = x / 2;
-
         int ans = 0;
 
         
